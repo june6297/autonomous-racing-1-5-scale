@@ -1,6 +1,36 @@
+/build/
+/install/
+/log/
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+/choi_ws/build/
+/choi_ws/install/
+/choi_ws/log/
+/choi/logs/
 __pycache__/
 *.py[cod]
-/choi/logs/
+*.egg-info/
+.pytest_cache/
+.ntrip.env
+.env
+
+# Local vehicle firmware reference
+/firmware/
+
+# Upstream documentation assets and release tooling
+/ros2_ws/src/rplidar_ros/README.md
+/ros2_ws/src/rplidar_ros/debian/
+/ros2_ws/src/rplidar_ros/rplidar_A1.png
+/ros2_ws/src/rplidar_ros/rplidar_A2.png
+/ros2_ws/src/zed-ros2-wrapper/.ci/
+/ros2_ws/src/zed-ros2-wrapper/.github/
+/ros2_ws/src/zed-ros2-wrapper/.gitlab-ci.yml
+/ros2_ws/src/zed-ros2-wrapper/CONTRIBUTING.md
+/ros2_ws/src/zed-ros2-wrapper/README.md
+/ros2_ws/src/zed-ros2-wrapper/docker/
+/ros2_ws/src/zed-ros2-wrapper/images/
+
 /choi/model/
 /choi/lane_segmentation.py
 *.pt
@@ -9,8 +39,6 @@ __pycache__/
 *.bag
 *.db3
 *.mcap
-.env
 .env.*
-.ntrip.env
 /waypoints/*
 !/waypoints/example.csv

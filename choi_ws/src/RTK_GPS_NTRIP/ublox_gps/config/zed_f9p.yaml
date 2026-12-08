@@ -1,0 +1,44 @@
+ublox_gps_node:
+  ros__parameters:
+    debug: 2
+    device: /dev/ttyACM0
+    frame_id: gps
+    rtcm_input_topic: "/ntrip_client/rtcm"
+    firmware_version: 9
+    
+    uart1:
+      baudrate: 115200
+      in: 0
+      out: 0
+    
+    usb:
+      in: 39
+      out: 3
+    
+    tmode3: 0
+    dgnss_mode: 3
+    
+    rate: 10.0
+    nav_rate: 1
+    
+    dynamic_model: "automotive"
+    
+    enable_ppp: false
+    
+    inf:
+      all: true
+    
+    publish:
+      all: true
+      nav:
+        posllh: true
+        velned: true
+        status: true
+        pvt: true
+        relposned: true
+      rxm:
+        rtcm: true
+    
+    save:
+      mask: 3103
+      device: 4
