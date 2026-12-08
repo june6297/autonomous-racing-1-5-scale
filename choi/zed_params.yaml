@@ -1,0 +1,39 @@
+/**:
+  ros__parameters:
+
+    general:
+      grab_resolution: 'HD720'
+      grab_frame_rate: 60
+      pub_frame_rate: 60.0
+
+    video:
+      
+      # ★★★ 아래 3줄을 반드시 추가/수정해 주세요 ★★★
+      auto_exposure_gain: true   # 자동 노출 및 자동 게인 비활성화
+      # exposure: 20                # 셔터 스피드 강제 단축 (0~100). 낮을수록 프레임 방어에 유리하지만 어두워짐
+      # gain: 80                    # 센서 민감도 (0~100). exposure를 낮춰 어두워진 화면을 밝게 보정
+
+    depth:
+      depth_mode: 'NONE'             # ★ GPU depth 완전 차단
+      depth_stabilization: 0
+
+    sensors:
+      publish_imu_tf: false
+      sensors_image_sync: false
+      sensors_pub_rate: 1.0         # 최소값으로 설정 (0은 SDK 에러 가능)
+
+    pos_tracking:
+      pos_tracking_enabled: false
+      imu_fusion: false
+
+    stream_server:
+      stream_enabled: false
+
+    mapping:
+      mapping_enabled: false
+
+    object_detection:
+      od_enabled: false
+
+    body_tracking:
+      bt_enabled: false

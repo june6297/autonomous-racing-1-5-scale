@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+/choi/logs/
+/choi/model/
+/choi/lane_segmentation.py
+*.pt
+*.engine
+*.onnx
+*.bag
+*.db3
+*.mcap
+.env
+.env.*
+.ntrip.env
+/waypoints/*
+!/waypoints/example.csv
